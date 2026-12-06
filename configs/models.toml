@@ -4,6 +4,7 @@
 
 ["qwen2.5-omni-7b"]
 label = "Qwen-Omni"  # short name in tables and figures
+name = "Qwen2.5-Omni-7B"  # exact model name, as released (paper table and figures)
 llm = "Qwen2.5"  # language-model family underneath
 size = "7B"
 model_id = "Qwen/Qwen2.5-Omni-7B"
@@ -13,6 +14,7 @@ note = "Text-producing part (Thinker) only, no audio. Run 2026-10-18."
 
 ["internvl2.5-8b"]
 label = "InternVL"
+name = "InternVL2.5-8B-MPO"
 llm = "InternLM2.5"  # language-model family underneath
 size = "8B"
 model_id = "OpenGVLab/InternVL2_5-8B-MPO-hf"
@@ -22,6 +24,7 @@ note = "InternVL2.5-8B after preference optimization, the native-transformers re
 
 ["qwen2.5-vl-7b"]
 label = "Qwen-VL"
+name = "Qwen2.5-VL-7B-Instruct"
 llm = "Qwen2.5"  # language-model family underneath
 size = "7B"
 model_id = "Qwen/Qwen2.5-VL-7B-Instruct"
@@ -31,6 +34,7 @@ note = "Evaluated in the MoMentS paper. Native-resolution frames, the same video
 
 ["llava-video-7b"]
 label = "LLaVA-Video"
+name = "LLaVA-Video-7B-Qwen2"
 llm = "Qwen2"  # language-model family underneath
 size = "7B"
 model_id = "Isotr0py/LLaVA-Video-7B-Qwen2-hf"
@@ -40,6 +44,7 @@ note = "LLaVA-Video-7B-Qwen2 (evaluated in the MoMentS paper) in its community t
 
 ["gemma-4-12b"]
 label = "Gemma"
+name = "gemma-4-12B-it"
 llm = "Gemma 4"  # language-model family underneath
 size = "12B"
 model_id = "google/gemma-4-12B-it"
@@ -49,6 +54,7 @@ note = "A recent open model from a non-Qwen family; thinking off. Up to 70 token
 
 ["glm-4.6v-flash"]
 label = "GLM"
+name = "GLM-4.6V-Flash"
 llm = "GLM-4"  # language-model family underneath
 size = "10B"
 model_id = "zai-org/GLM-4.6V-Flash"
@@ -58,6 +64,7 @@ note = "Zhipu GLM family, the largest GLM vision model that fits on one L40S (10
 
 ["perception-lm-8b"]
 label = "PLM"
+name = "Perception-LM-8B"
 llm = "Llama 3.1"  # language-model family underneath
 size = "8B"
 model_id = "facebook/Perception-LM-8B"

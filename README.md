@@ -141,7 +141,7 @@ All numbers below are in [notebooks/compare_models.ipynb](notebooks/compare_mode
 - Told that a video exists (T_told), it abstains a little more (48% to 52%), slightly more where the video mattered
   (+0.060 vs +0.038 P(E), p = 0.012).
 - 9.2% of wrong-video explanations notice the mismatch; 23% still cite things seen.
-- Its evidence-question answers follow the letter position (the option shown as C is picked 34–47% of the time), so
+- Without evidence (Q_noE, Q) its evidence-question answers lean on the letter position (the option shown as C is picked 44–47% of the time), so
   "says it used a video" (66% even without one) is unreliable for GLM; its explanations are the better self-report.
 - Judges agree (kappa 0.79–0.99).
 
